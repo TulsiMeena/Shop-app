@@ -1,0 +1,6 @@
+{
+  "name": "Royal Fashion",
+  "description": "Premium Indian fashion boutique catalogue and WhatsApp enquiry demo app with local demo management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

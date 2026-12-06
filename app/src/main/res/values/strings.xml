@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">Royal Fashion</string>
+    <string name="brand_wordmark">ROYAL FASHION</string>
+    <string name="brand_tagline">Your Style, Your Identity</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_wishlist">Wishlist</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Home -->
+    <string name="search_placeholder">Search kurtas, blazers, sarees, denim…</string>
+    <string name="hero_eyebrow">JAIPUR ATELIER • NEW SEASON</string>
+    <string name="hero_title">Effortless Indian Luxury</string>
+    <string name="hero_cta">Explore Collection</string>
+    <string name="section_categories">Shop by Category</string>
+    <string name="section_trending">Trending Now</string>
+    <string name="section_new_arrivals">New Arrivals</string>
+    <string name="section_best_sellers">Best Sellers</string>
+    <string name="section_special_offers">Special Offers</string>
+    <string name="see_all">View All</string>
+    <string name="whatsapp_concierge_title">Personal Styling &amp; Store Enquiry</string>
+    <string name="whatsapp_concierge_subtitle">Chat directly on WhatsApp for sizing, fabric details, or boutique visits.</string>
+    <string name="whatsapp_enquiry_cta">WhatsApp Enquiry</string>
+
+    <!-- Product -->
+    <string name="view_details">View Details</string>
+    <string name="select_size">Select Size</string>
+    <string name="quantity_label">Quantity</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="added_to_cart">Added to Cart</string>
+    <string name="add_to_wishlist">Save to Wishlist</string>
+    <string name="saved_in_wishlist">Saved in Wishlist</string>
+    <string name="enquire_whatsapp">Enquire on WhatsApp</string>
+    <string name="product_details_title">Piece Details</string>
+    <string name="description_heading">Craft &amp; Description</string>
+    <string name="inclusive_taxes">Inclusive of all taxes • In-store &amp; WhatsApp ordering</string>
+
+    <!-- Cart -->
+    <string name="cart_title">Shopping Bag</string>
+    <string name="cart_empty_title">Your shopping bag is empty</string>
+    <string name="cart_empty_subtitle">Explore our curated couture, tailored shirts, and ethnic ensembles to add pieces here.</string>
+    <string name="cart_subtotal">Subtotal</string>
+    <string name="cart_savings">You Save</string>
+    <string name="cart_delivery">Boutique Pickup / Delivery</string>
+    <string name="cart_delivery_complimentary">Complimentary</string>
+    <string name="cart_total">Estimated Total</string>
+    <string name="cart_whatsapp_order">Send Order Enquiry on WhatsApp</string>
+    <string name="cart_demo_notice">Interactive Store Demo — No online payment is charged. Send your bag directly via WhatsApp to enquire with the store.</string>
+    <string name="continue_shopping">Explore Catalogue</string>
+
+    <!-- Wishlist -->
+    <string name="wishlist_title">Saved Wishlist</string>
+    <string name="wishlist_empty_title">No saved pieces yet</string>
+    <string name="wishlist_empty_subtitle">Tap the heart on any garment you love to curate your personal lookbook.</string>
+
+    <!-- Profile / Store Info -->
+    <string name="profile_title">Store &amp; Concierge</string>
+    <string name="store_info_badge">EDITABLE DEMO STORE DETAILS</string>
+    <string name="store_address_label">Boutique Address</string>
+    <string name="store_hours_label">Opening Hours</string>
+    <string name="store_phone_label">Concierge Phone</string>
+    <string name="store_instagram_label">Instagram</string>
+    <string name="open_store_location">Open Store Location</string>
+    <string name="call_store">Call Boutique</string>
+    <string name="open_instagram">View Instagram</string>
+    <string name="admin_portal_title">Shop Owner Demo Management</string>
+    <string name="admin_portal_subtitle">Edit store info, prices, and products live for client presentations.</string>
+    <string name="open_admin_cta">Manage Demo</string>
+
+    <!-- Admin -->
+    <string name="admin_pin_title">Demo Management Access</string>
+    <string name="admin_pin_subtitle">Enter the 4-digit presenter PIN to customise store details and catalogue items.</string>
+    <string name="admin_pin_hint">Demo Presenter PIN: 1234</string>
+    <string name="admin_pin_error">Incorrect PIN. Try 1234 for the demo presenter panel.</string>
+    <string name="admin_unlock">Unlock Panel</string>
+    <string name="admin_tab_store">Store Details</string>
+    <string name="admin_tab_products">Catalogue</string>
+    <string name="admin_add_product">Add Product</string>
+    <string name="admin_save_changes">Save Changes</string>
+    <string name="admin_reset_demo">Reset Demo Data</string>
+
+    <!-- Fallbacks & Errors -->
+    <string name="whatsapp_fallback_title">WhatsApp Preview</string>
+    <string name="whatsapp_fallback_desc">WhatsApp is not installed on this device. You can copy your pre-filled enquiry message below or dial the boutique directly.</string>
+    <string name="copy_message">Copy Message</string>
+    <string name="copied_feedback">Enquiry message copied</string>
+    <string name="close_label">Close</string>
+    <string name="no_results_title">No matching pieces found</string>
+    <string name="no_results_subtitle">Try a different keyword or browse our curated categories.</string>
+</resources>
